@@ -1,0 +1,11 @@
+main:
+  - title: "Education"
+    url: "/#education"
+  - title: "Projects"
+    url: "/#projects"
+  - title: "Awards"
+    url: "/#awards"
+  - title: "News"
+    url: "/#news"
+  - title: "Contact"
+    url: "/#contact"
