@@ -11,25 +11,27 @@ redirect_from:
 
 I'm currently focused on AI agents and open to job opportunities.
 
-## Education
+## 🎓 Education {#education}
 
 - **Shandong University** · M.S. in Software Engineering, 2025–present
 - **Hohai University** · B.S. in Computer Science, 2021–2025
 
-## Projects
+## 🔥 News {#news}
+
+- 2026/12-[Stay tuned.](https://www.taylorswift.com)
+- 2024/03-[One paper was published in Environmental Pollution.](https://www.sciencedirect.com/science/article/pii/S0269749124001751)
+
+## 🚀 Projects {#projects}
 
 - **[LLVM Runtime Prediction](https://github.com/henryhan2003/llvm-runtime-prediction)** · Initial project for Linux migration.
 
-## Awards
+## 🏆 Competitions {#competitions}
+
+## 🎖 Honors and Awards {#awards}
 
 - **National Scholarship** · Ministry of Education, 2024
 - **Acadamic Scholarship*2** · Shandong University, 2025-2027
 - **Acadamic Scholarship*4** · Hohai University, 2021-2025
-
-## News
-
-- 2026/12-[Stay tuned.](https://www.taylorswift.com)
-- 2024/03-[One paper was published in Environmental Pollution.](https://www.sciencedirect.com/science/article/pii/S0269749124001751)
 
 ## Contact
 
