@@ -23,10 +23,12 @@ I'm currently focused on AI agents and open to job opportunities.
 ## Awards
 
 - **National Scholarship** · Ministry of Education, 2024
+- **Acadamic Scholarship*2** · Shandong University, 2025-2027
+- **Acadamic Scholarship*4** · Hohai University, 2021-2025
 
 ## News
 
-- 2026-12-[Stay tuned.](https://www.taylorswift.com)
+- 2026/12-[Stay tuned.](https://www.taylorswift.com)
 
 ## Contact
 
