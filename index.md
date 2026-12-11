@@ -26,7 +26,7 @@ I'm currently focused on AI agents and open to job opportunities.
 
 ## News
 
-- 2024/1-[None](website)
+- 2026-12-[Stay tuned.](https://www.taylorswift.com)
 
 ## Contact
 
