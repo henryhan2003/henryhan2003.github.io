@@ -29,7 +29,7 @@ I'm currently focused on AI agents and open to job opportunities.
 ## News
 
 - 2026/12-[Stay tuned.](https://www.taylorswift.com)
-- 2024/03-[One paper was published in Environmental Pollution](https://www.sciencedirect.com/science/article/pii/S0269749124001751)
+- 2024/03-[One paper was published in Environmental Pollution.](https://www.sciencedirect.com/science/article/pii/S0269749124001751)
 
 ## Contact
 
