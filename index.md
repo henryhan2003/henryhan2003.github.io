@@ -18,7 +18,6 @@ I'm currently focused on AI agents and open to job opportunities.
 
 ## Projects
 
-- **[SDU OJ](https://www.sduoj.best/)** · Project leader for Shandong University's competitive programming platform.
 - **[LLVM Runtime Prediction](https://github.com/henryhan2003/llvm-runtime-prediction)** · Initial project for Linux migration.
 
 ## Awards
@@ -27,7 +26,7 @@ I'm currently focused on AI agents and open to job opportunities.
 
 ## News
 
-- [禹思｜我与学长聊创训](https://mp.weixin.qq.com/s/SN0VVYCD5U9nzXDGUFGxxw)
+- 2024/1-[None](website)
 
 ## Contact
 
